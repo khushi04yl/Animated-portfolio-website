@@ -4,17 +4,6 @@ A modern and responsive portfolio website built using **HTML, CSS, and JavaScrip
 
 The project showcases a clean and visually appealing design with performance-optimized animations and responsive layouts, making it suitable for desktop, tablet, and mobile devices.
 
----
-
-## 📸 Preview
-
-> Add a screenshot or GIF of your website here.
-
-```
-assets/preview.png
-```
-
----
 
 ## ✨ Features
 
@@ -51,21 +40,6 @@ assets/preview.png
 
 ---
 
-## 📂 Project Structure
-
-```
-animated-portfolio-website/
-│
-├── assets/
-│   ├── images/
-│   ├── videos/
-│   └── fonts/
-│
-├── index.html
-├── style.css
-├── script.js
-└── README.md
-```
 
 ---
 
@@ -112,18 +86,7 @@ Through this project, I gained practical experience with:
 * Performance optimization
 * Frontend project structuring
 
----
 
-## 🔮 Future Enhancements
-
-* Contact form integration
-* Dark/Light mode toggle
-* Project filtering
-* Blog section
-* Backend integration
-* Multi-language support
-
----
 
 ## 👩‍💻 Author
 
@@ -132,12 +95,6 @@ Through this project, I gained practical experience with:
 * Frontend & Web Developer
 * Passionate about creating responsive and interactive web experiences
 
----
 
-## 📄 License
-
-This project is open-source and available for learning and educational purposes.
-
----
 
 ⭐ If you found this project useful, consider giving it a **star** on GitHub!
